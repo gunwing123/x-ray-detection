@@ -22,6 +22,35 @@ NIH ChestX-ray14 data를 사용해 흉부 X-ray 이미지의 다중 질환 라�
 - NIH ChestX-ray14 이미지 폴더
 - 선택 사항: `*.pth`, `*.pt` 체크포인트
 
+## Results
+
+현재 노트북 기준 최고 성능은 다음과 같습니다.
+
+| Metric | Score |
+| --- | ---: |
+| Mean AUC | 0.8150 |
+| Micro AUC | 0.8271 |
+| Best class AUC | 0.9103 (Edema) |
+
+질환별 AUC:
+
+| Class | AUC |
+| --- | ---: |
+| Atelectasis | 0.7985 |
+| Cardiomegaly | 0.8924 |
+| Consolidation | 0.8034 |
+| Edema | 0.9103 |
+| Effusion | 0.8932 |
+| Emphysema | 0.8774 |
+| Fibrosis | 0.7542 |
+| Hernia | 0.8638 |
+| Infiltration | 0.6973 |
+| Mass | 0.8337 |
+| Nodule | 0.7419 |
+| Pleural_Thickening | 0.7866 |
+| Pneumonia | 0.7201 |
+| Pneumothorax | 0.8371 |
+
 ## Workflow
 
 1. 의존성 설치
