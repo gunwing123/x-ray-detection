@@ -1,0 +1,11 @@
+jupyter
+matplotlib
+numpy
+opencv-python
+pandas
+pillow
+scikit-learn
+seaborn
+torch
+torchvision
+import-ipynb

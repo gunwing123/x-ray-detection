@@ -1,0 +1,24 @@
+# Local data
+*.csv
+*.txt
+!requirements.txt
+images/
+images_*/
+data/
+Data/
+
+# Model artifacts
+*.pt
+*.pth
+*.ckpt
+
+# Documentation/data bundles from source dataset
+*.pdf
+*.zip
+
+# Jupyter/Python
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
