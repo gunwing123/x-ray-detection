@@ -4,16 +4,16 @@ NIH ChestX-ray14 data를 사용해 흉부 X-ray 이미지의 다중 질환 라�
 
 ## Repository Contents
 
-- `main.ipynb`: DenseNet 기반 multi-label classification 학습 및 Grad-CAM 확인
-- `EDA.ipynb`: `Data_Entry_2017.csv` 기반 라벨 분포와 메타데이터 탐색
-- `unzip.ipynb`: 원본 이미지 압축 해제 유틸리티
+- `main.py`: DenseNet 기반 multi-label classification 학습 및 Grad-CAM 확인
+- `EDA.py`: `Data_Entry_2017.csv` 기반 라벨 분포와 메타데이터 전처리
+- `unzip.py`: 원본 이미지 압축 해제 유틸리티
 - `requirements.txt`: 노트북 실행에 필요한 주요 Python 패키지
 
 ## Data
 
 이 저장소는 대용량 원본 데이터와 학습된 체크포인트를 git에 포함하지 않습니다.
 
-필요한 파일을 `X-ray/` 아래에 배치한 뒤 노트북을 실행하세요.
+필요한 파일을 `X-ray/` 아래에 배치한 뒤 스크립트를 실행하세요.
 
 - `Data_Entry_2017.csv`
 - `BBox_List_2017.csv`
@@ -24,7 +24,7 @@ NIH ChestX-ray14 data를 사용해 흉부 X-ray 이미지의 다중 질환 라�
 
 ## Results
 
-현재 노트북 기준 최고 성능은 다음과 같습니다.
+현재 실험 기준 최고 성능은 다음과 같습니다.
 
 | Metric | Score |
 | --- | ---: |
@@ -62,22 +62,22 @@ pip install -r requirements.txt
 2. 데이터 압축 해제 또는 경로 확인
 
 ```bash
-jupyter lab unzip.ipynb
+python unzip.py
 ```
 
 3. EDA 실행
 
 ```bash
-jupyter lab EDA.ipynb
+python EDA.py
 ```
 
 4. 학습 및 Grad-CAM 확인
 
 ```bash
-jupyter lab main.ipynb
+python main.py
 ```
 
 ## Notes
 
-- `main.ipynb`는 CUDA 환경을 기준으로 작성되어 있습니다.
+- `main.py`는 CUDA 환경을 기준으로 작성되어 있습니다.
 - 원본 이미지, CSV, PDF, 체크포인트는 상위 `.gitignore`에서 제외됩니다.

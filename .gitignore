@@ -17,6 +17,7 @@ Data/
 *.zip
 
 # Jupyter/Python
+*.ipynb
 .ipynb_checkpoints/
 __pycache__/
 *.py[cod]
